@@ -1,0 +1,14 @@
+{
+  "title": "Server Load Dashboard",
+  "metrics": ["cpu", "load", "memory", "swap", "disk", "network"],
+  "hosts": [
+    {
+      "name": "local",
+      "ssh": null
+    },
+    {
+      "name": "remote-1",
+      "ssh": "remote-1"
+    }
+  ]
+}

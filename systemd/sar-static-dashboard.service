@@ -1,0 +1,7 @@
+[Unit]
+Description=Generate static sysstat dashboard
+Documentation=file:/opt/sar-static-dashboard/README.md
+
+[Service]
+Type=oneshot
+ExecStart=/opt/sar-static-dashboard/bin/sar_static_dashboard.py --config /etc/sar-static-dashboard/config.json --output /var/www/sysstat-dashboard
